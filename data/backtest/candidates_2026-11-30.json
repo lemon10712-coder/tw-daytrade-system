@@ -1,0 +1,42 @@
+[
+  {
+    "stock_id": "3691",
+    "name": "碩禾",
+    "direction": "long",
+    "prev_close": 114.0,
+    "entry_reference": 122.16666666666667,
+    "stop_price": 110.37238095238096,
+    "target_price": 145.7552380952381,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3017",
+    "name": "奇鋐",
+    "direction": "long",
+    "prev_close": 2795.0,
+    "entry_reference": 2828.3333333333335,
+    "stop_price": 2565.6190476190477,
+    "target_price": 3353.761904761905,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2382",
+    "name": "廣達",
+    "direction": "long",
+    "prev_close": 281.0,
+    "entry_reference": 278.5,
+    "stop_price": 267.48571428571427,
+    "target_price": 300.52857142857147,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6669",
+    "name": "緯穎",
+    "direction": "long",
+    "prev_close": 1570.0,
+    "entry_reference": 1641.6666666666667,
+    "stop_price": 1549.5238095238096,
+    "target_price": 1825.952380952381,
+    "atr_multiple": 1.2
+  }
+]
