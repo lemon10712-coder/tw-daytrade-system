@@ -1,0 +1,102 @@
+[
+  {
+    "stock_id": "3715",
+    "name": "定穎投控",
+    "direction": "long",
+    "prev_close": 139.5,
+    "entry_reference": 150.16666666666666,
+    "stop_price": 138.5095238095238,
+    "target_price": 173.48095238095235,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "7788",
+    "name": "松川精密",
+    "direction": "long",
+    "prev_close": 220.5,
+    "entry_reference": 228.16666666666666,
+    "stop_price": 214.15238095238095,
+    "target_price": 256.1952380952381,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6274",
+    "name": "台燿",
+    "direction": "long",
+    "prev_close": 800.0,
+    "entry_reference": 834.0,
+    "stop_price": 754.8,
+    "target_price": 992.4000000000001,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2379",
+    "name": "瑞昱",
+    "direction": "long",
+    "prev_close": 755.0,
+    "entry_reference": 740.6666666666666,
+    "stop_price": 715.2095238095237,
+    "target_price": 791.5809523809525,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "8299",
+    "name": "群聯",
+    "direction": "long",
+    "prev_close": 1735.0,
+    "entry_reference": 1850.0,
+    "stop_price": 1723.142857142857,
+    "target_price": 2103.714285714286,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "4961",
+    "name": "天鈺",
+    "direction": "long",
+    "prev_close": 173.0,
+    "entry_reference": 174.16666666666666,
+    "stop_price": 166.6238095238095,
+    "target_price": 189.25238095238095,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3691",
+    "name": "碩禾",
+    "direction": "long",
+    "prev_close": 125.0,
+    "entry_reference": 133.0,
+    "stop_price": 120.82,
+    "target_price": 157.36,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2466",
+    "name": "冠西電",
+    "direction": "long",
+    "prev_close": 361.5,
+    "entry_reference": 397.5,
+    "stop_price": 361.8857142857143,
+    "target_price": 468.7285714285714,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2486",
+    "name": "一詮",
+    "direction": "long",
+    "prev_close": 134.5,
+    "entry_reference": 142.5,
+    "stop_price": 132.9,
+    "target_price": 161.7,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "8454",
+    "name": "富邦媒",
+    "direction": "short",
+    "prev_close": 205.0,
+    "entry_reference": 207.33333333333334,
+    "stop_price": 216.63333333333335,
+    "target_price": 188.73333333333332,
+    "atr_multiple": 1.2
+  }
+]
