@@ -1,0 +1,112 @@
+[
+  {
+    "stock_id": "3661",
+    "name": "世芯-KY",
+    "direction": "long",
+    "prev_close": 3950.0,
+    "entry_reference": 4081.6666666666665,
+    "stop_price": 3782.523809523809,
+    "target_price": 4679.952380952382,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3189",
+    "name": "景碩",
+    "direction": "long",
+    "prev_close": 579.0,
+    "entry_reference": 594.0,
+    "stop_price": 550.8,
+    "target_price": 680.4000000000001,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6187",
+    "name": "萬潤",
+    "direction": "long",
+    "prev_close": 838.0,
+    "entry_reference": 843.3333333333334,
+    "stop_price": 768.7619047619048,
+    "target_price": 992.4761904761905,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2313",
+    "name": "華通",
+    "direction": "long",
+    "prev_close": 202.5,
+    "entry_reference": 229.0,
+    "stop_price": 213.7,
+    "target_price": 259.6,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3715",
+    "name": "定穎投控",
+    "direction": "long",
+    "prev_close": 153.0,
+    "entry_reference": 165.5,
+    "stop_price": 154.05714285714285,
+    "target_price": 188.3857142857143,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3533",
+    "name": "嘉澤",
+    "direction": "long",
+    "prev_close": 1575.0,
+    "entry_reference": 1723.3333333333333,
+    "stop_price": 1609.7619047619046,
+    "target_price": 1950.4761904761906,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6285",
+    "name": "啟碁",
+    "direction": "long",
+    "prev_close": 216.0,
+    "entry_reference": 214.5,
+    "stop_price": 199.92857142857144,
+    "target_price": 243.6428571428571,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3491",
+    "name": "昇達科",
+    "direction": "long",
+    "prev_close": 1720.0,
+    "entry_reference": 1691.6666666666667,
+    "stop_price": 1563.5238095238096,
+    "target_price": 1947.952380952381,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "7717",
+    "name": "萊德光電-KY",
+    "direction": "long",
+    "prev_close": 672.0,
+    "entry_reference": 702.6666666666666,
+    "stop_price": 646.9095238095238,
+    "target_price": 814.1809523809524,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "1736",
+    "name": "喬山",
+    "direction": "short",
+    "prev_close": 103.0,
+    "entry_reference": 103.5,
+    "stop_price": 107.22857142857143,
+    "target_price": 96.04285714285714,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6890",
+    "name": "來億-KY",
+    "direction": "short",
+    "prev_close": 142.0,
+    "entry_reference": 139.66666666666666,
+    "stop_price": 147.5095238095238,
+    "target_price": 123.98095238095235,
+    "atr_multiple": 1.2
+  }
+]
