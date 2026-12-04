@@ -1,0 +1,92 @@
+[
+  {
+    "stock_id": "3715",
+    "name": "定穎投控",
+    "direction": "long",
+    "prev_close": 162.0,
+    "entry_reference": 168.83333333333334,
+    "stop_price": 157.64761904761906,
+    "target_price": 191.2047619047619,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2313",
+    "name": "華通",
+    "direction": "long",
+    "prev_close": 226.0,
+    "entry_reference": 232.5,
+    "stop_price": 216.68571428571428,
+    "target_price": 264.12857142857143,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2316",
+    "name": "楠梓電",
+    "direction": "long",
+    "prev_close": 122.5,
+    "entry_reference": 130.66666666666666,
+    "stop_price": 121.30666666666666,
+    "target_price": 149.38666666666666,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2466",
+    "name": "冠西電",
+    "direction": "long",
+    "prev_close": 411.0,
+    "entry_reference": 413.1666666666667,
+    "stop_price": 382.2666666666667,
+    "target_price": 474.96666666666664,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3441",
+    "name": "聯一光",
+    "direction": "long",
+    "prev_close": 169.0,
+    "entry_reference": 171.83333333333334,
+    "stop_price": 156.57619047619048,
+    "target_price": 202.34761904761908,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "5234",
+    "name": "達興材料",
+    "direction": "long",
+    "prev_close": 228.0,
+    "entry_reference": 233.16666666666666,
+    "stop_price": 220.6952380952381,
+    "target_price": 258.1095238095238,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3189",
+    "name": "景碩",
+    "direction": "long",
+    "prev_close": 580.0,
+    "entry_reference": 612.6666666666666,
+    "stop_price": 572.3809523809523,
+    "target_price": 693.2380952380953,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3105",
+    "name": "穩懋",
+    "direction": "long",
+    "prev_close": 564.0,
+    "entry_reference": 596.6666666666666,
+    "stop_price": 545.3666666666667,
+    "target_price": 699.2666666666665,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2344",
+    "name": "華邦電",
+    "direction": "long",
+    "prev_close": 114.0,
+    "entry_reference": 117.83333333333333,
+    "stop_price": 110.11047619047619,
+    "target_price": 133.27904761904762,
+    "atr_multiple": 1.2
+  }
+]

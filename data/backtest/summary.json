@@ -588,28 +588,39 @@
       "atr_multiples_used": [
         1.2
       ]
+    },
+    "2026-12-03": {
+      "total_candidates": 11,
+      "entry_touched": 11,
+      "hit_stop_only": 0,
+      "hit_target_only": 0,
+      "both_same_day": 0,
+      "neither": 11,
+      "atr_multiples_used": [
+        1.2
+      ]
     }
   },
   "cumulative": {
-    "total_candidates": 472,
-    "entry_touched": 277,
+    "total_candidates": 483,
+    "entry_touched": 288,
     "hit_stop_only": 95,
     "hit_target_only": 34,
     "both_same_day": 10,
-    "neither": 138,
-    "entry_touch_rate": 0.5869,
-    "sample_trading_days": 57
+    "neither": 149,
+    "entry_touch_rate": 0.5963,
+    "sample_trading_days": 58
   },
   "by_atr_multiple": {
     "1.2": {
-      "total_candidates": 382,
-      "entry_touched": 211,
+      "total_candidates": 393,
+      "entry_touched": 222,
       "hit_stop_only": 72,
       "hit_target_only": 24,
       "both_same_day": 6,
-      "neither": 109,
-      "trading_days": 44,
-      "entry_touch_rate": 0.5524
+      "neither": 120,
+      "trading_days": 45,
+      "entry_touch_rate": 0.5649
     }
   }
 }
