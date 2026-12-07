@@ -1,0 +1,62 @@
+[
+  {
+    "stock_id": "2480",
+    "name": "敦陽科",
+    "direction": "long",
+    "prev_close": 194.0,
+    "entry_reference": 204.5,
+    "stop_price": 197.77142857142857,
+    "target_price": 217.95714285714286,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6590",
+    "name": "普鴻",
+    "direction": "long",
+    "prev_close": 96.7,
+    "entry_reference": 116.5,
+    "stop_price": 108.58857142857143,
+    "target_price": 132.32285714285715,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "8099",
+    "name": "大世科",
+    "direction": "long",
+    "prev_close": 192.5,
+    "entry_reference": 194.5,
+    "stop_price": 179.45714285714286,
+    "target_price": 224.5857142857143,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2316",
+    "name": "楠梓電",
+    "direction": "long",
+    "prev_close": 134.5,
+    "entry_reference": 134.5,
+    "stop_price": 125.14,
+    "target_price": 153.22,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3715",
+    "name": "定穎投控",
+    "direction": "long",
+    "prev_close": 172.0,
+    "entry_reference": 164.83333333333334,
+    "stop_price": 152.7904761904762,
+    "target_price": 188.91904761904763,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2313",
+    "name": "華通",
+    "direction": "long",
+    "prev_close": 235.5,
+    "entry_reference": 223.16666666666666,
+    "stop_price": 206.58095238095237,
+    "target_price": 256.3380952380952,
+    "atr_multiple": 1.2
+  }
+]
