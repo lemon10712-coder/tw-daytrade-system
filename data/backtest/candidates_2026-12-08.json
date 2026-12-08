@@ -1,0 +1,72 @@
+[
+  {
+    "stock_id": "3029",
+    "name": "零壹",
+    "direction": "long",
+    "prev_close": 151.5,
+    "entry_reference": 150.0,
+    "stop_price": 143.57142857142858,
+    "target_price": 162.85714285714283,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6590",
+    "name": "普鴻",
+    "direction": "long",
+    "prev_close": 116.5,
+    "entry_reference": 127.5,
+    "stop_price": 118.92857142857143,
+    "target_price": 144.64285714285714,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "8099",
+    "name": "大世科",
+    "direction": "long",
+    "prev_close": 206.0,
+    "entry_reference": 199.33333333333334,
+    "stop_price": 185.10476190476192,
+    "target_price": 227.7904761904762,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2597",
+    "name": "潤弘",
+    "direction": "long",
+    "prev_close": 199.0,
+    "entry_reference": 196.5,
+    "stop_price": 192.68571428571428,
+    "target_price": 204.12857142857143,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2458",
+    "name": "義隆",
+    "direction": "short",
+    "prev_close": 107.0,
+    "entry_reference": 103.66666666666667,
+    "stop_price": 108.08095238095238,
+    "target_price": 94.83809523809525,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "4991",
+    "name": "環宇-KY",
+    "direction": "short",
+    "prev_close": 254.5,
+    "entry_reference": 252.5,
+    "stop_price": 281.9428571428571,
+    "target_price": 193.61428571428576,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "7822",
+    "name": "倍利科",
+    "direction": "short",
+    "prev_close": 547.0,
+    "entry_reference": 510.3333333333333,
+    "stop_price": 553.4904761904762,
+    "target_price": 424.0190476190475,
+    "atr_multiple": 1.2
+  }
+]
