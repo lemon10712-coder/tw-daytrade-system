@@ -1,0 +1,92 @@
+[
+  {
+    "stock_id": "6590",
+    "name": "普鴻",
+    "direction": "long",
+    "prev_close": 128.0,
+    "entry_reference": 138.5,
+    "stop_price": 129.44857142857143,
+    "target_price": 156.60285714285715,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "8099",
+    "name": "大世科",
+    "direction": "long",
+    "prev_close": 200.5,
+    "entry_reference": 199.0,
+    "stop_price": 185.92857142857142,
+    "target_price": 225.14285714285717,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3029",
+    "name": "零壹",
+    "direction": "long",
+    "prev_close": 152.0,
+    "entry_reference": 147.5,
+    "stop_price": 141.62857142857143,
+    "target_price": 159.24285714285713,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3532",
+    "name": "台勝科",
+    "direction": "short",
+    "prev_close": 184.5,
+    "entry_reference": 182.33333333333334,
+    "stop_price": 198.40476190476193,
+    "target_price": 150.19047619047618,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3583",
+    "name": "辛耘",
+    "direction": "short",
+    "prev_close": 420.5,
+    "entry_reference": 411.6666666666667,
+    "stop_price": 441.92380952380955,
+    "target_price": 351.15238095238095,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2408",
+    "name": "南亞科",
+    "direction": "short",
+    "prev_close": 334.0,
+    "entry_reference": 326.5,
+    "stop_price": 349.6857142857143,
+    "target_price": 280.1285714285714,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "8155",
+    "name": "博智",
+    "direction": "short",
+    "prev_close": 176.0,
+    "entry_reference": 176.66666666666666,
+    "stop_price": 201.35238095238094,
+    "target_price": 127.29523809523809,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3037",
+    "name": "欣興",
+    "direction": "short",
+    "prev_close": 710.0,
+    "entry_reference": 673.3333333333334,
+    "stop_price": 728.5333333333334,
+    "target_price": 562.9333333333333,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "4542",
+    "name": "科嶠",
+    "direction": "short",
+    "prev_close": 179.5,
+    "entry_reference": 180.33333333333334,
+    "stop_price": 202.01904761904763,
+    "target_price": 136.96190476190478,
+    "atr_multiple": 1.2
+  }
+]
