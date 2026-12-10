@@ -1,0 +1,62 @@
+[
+  {
+    "stock_id": "6590",
+    "name": "普鴻",
+    "direction": "long",
+    "prev_close": 140.5,
+    "entry_reference": 148.33333333333334,
+    "stop_price": 138.91333333333336,
+    "target_price": 167.17333333333332,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "8272",
+    "name": "全景軟體",
+    "direction": "long",
+    "prev_close": 115.5,
+    "entry_reference": 120.16666666666667,
+    "stop_price": 111.07238095238095,
+    "target_price": 138.35523809523812,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2480",
+    "name": "敦陽科",
+    "direction": "long",
+    "prev_close": 188.5,
+    "entry_reference": 188.83333333333334,
+    "stop_price": 181.2047619047619,
+    "target_price": 204.0904761904762,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6922",
+    "name": "宸曜",
+    "direction": "long",
+    "prev_close": 209.5,
+    "entry_reference": 221.33333333333334,
+    "stop_price": 209.93333333333334,
+    "target_price": 244.13333333333335,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6579",
+    "name": "研揚",
+    "direction": "long",
+    "prev_close": 146.0,
+    "entry_reference": 147.16666666666666,
+    "stop_price": 142.23809523809524,
+    "target_price": 157.0238095238095,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2395",
+    "name": "研華",
+    "direction": "long",
+    "prev_close": 654.0,
+    "entry_reference": 676.3333333333334,
+    "stop_price": 644.9619047619047,
+    "target_price": 739.0761904761906,
+    "atr_multiple": 1.2
+  }
+]
