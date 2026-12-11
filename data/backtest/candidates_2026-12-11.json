@@ -1,0 +1,92 @@
+[
+  {
+    "stock_id": "4551",
+    "name": "智伸科",
+    "direction": "long",
+    "prev_close": 127.5,
+    "entry_reference": 133.66666666666666,
+    "stop_price": 126.85238095238094,
+    "target_price": 147.2952380952381,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2254",
+    "name": "巨鎧精密-創",
+    "direction": "long",
+    "prev_close": 122.5,
+    "entry_reference": 124.0,
+    "stop_price": 122.5,
+    "target_price": 127.0,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2207",
+    "name": "和泰車",
+    "direction": "long",
+    "prev_close": 512.0,
+    "entry_reference": 525.3333333333334,
+    "stop_price": 506.47619047619054,
+    "target_price": 563.047619047619,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6643",
+    "name": "M31",
+    "direction": "short",
+    "prev_close": 313.5,
+    "entry_reference": 294.0,
+    "stop_price": 321.5571428571429,
+    "target_price": 238.88571428571424,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6829",
+    "name": "千附精密",
+    "direction": "short",
+    "prev_close": 165.5,
+    "entry_reference": 152.66666666666666,
+    "stop_price": 162.78095238095239,
+    "target_price": 132.4380952380952,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "7856",
+    "name": "漢測",
+    "direction": "short",
+    "prev_close": 1705.0,
+    "entry_reference": 1550.0,
+    "stop_price": 1703.857142857143,
+    "target_price": 1242.2857142857142,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6715",
+    "name": "嘉基",
+    "direction": "short",
+    "prev_close": 259.5,
+    "entry_reference": 263.8333333333333,
+    "stop_price": 283.0333333333333,
+    "target_price": 225.43333333333334,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2368",
+    "name": "金像電",
+    "direction": "short",
+    "prev_close": 744.0,
+    "entry_reference": 736.6666666666666,
+    "stop_price": 814.2380952380952,
+    "target_price": 581.5238095238095,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6805",
+    "name": "富世達",
+    "direction": "short",
+    "prev_close": 1560.0,
+    "entry_reference": 1598.3333333333333,
+    "stop_price": 1711.904761904762,
+    "target_price": 1371.190476190476,
+    "atr_multiple": 1.2
+  }
+]
