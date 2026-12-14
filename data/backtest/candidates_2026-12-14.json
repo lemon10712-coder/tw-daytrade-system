@@ -1,0 +1,122 @@
+[
+  {
+    "stock_id": "6752",
+    "name": "叡揚",
+    "direction": "long",
+    "prev_close": 115.0,
+    "entry_reference": 125.16666666666667,
+    "stop_price": 120.64095238095238,
+    "target_price": 134.21809523809526,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6938",
+    "name": "藍新資訊",
+    "direction": "long",
+    "prev_close": 98.2,
+    "entry_reference": 103.03333333333335,
+    "stop_price": 98.55904761904763,
+    "target_price": 111.98190476190477,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6590",
+    "name": "普鴻",
+    "direction": "long",
+    "prev_close": 169.5,
+    "entry_reference": 178.5,
+    "stop_price": 167.05714285714285,
+    "target_price": 201.3857142857143,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "7799",
+    "name": "禾榮科",
+    "direction": "long",
+    "prev_close": 504.0,
+    "entry_reference": 506.0,
+    "stop_price": 484.8285714285714,
+    "target_price": 548.3428571428572,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6945",
+    "name": "圓祥生技",
+    "direction": "long",
+    "prev_close": 115.0,
+    "entry_reference": 114.33333333333333,
+    "stop_price": 110.03047619047618,
+    "target_price": 122.93904761904763,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6782",
+    "name": "視陽",
+    "direction": "long",
+    "prev_close": 340.5,
+    "entry_reference": 339.0,
+    "stop_price": 331.8,
+    "target_price": 353.4,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6643",
+    "name": "M31",
+    "direction": "short",
+    "prev_close": 293.5,
+    "entry_reference": 308.5,
+    "stop_price": 331.5571428571429,
+    "target_price": 262.38571428571424,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "7856",
+    "name": "漢測",
+    "direction": "short",
+    "prev_close": 1535.0,
+    "entry_reference": 1463.3333333333333,
+    "stop_price": 1593.6190476190475,
+    "target_price": 1202.7619047619048,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6239",
+    "name": "力成",
+    "direction": "short",
+    "prev_close": 205.0,
+    "entry_reference": 191.83333333333334,
+    "stop_price": 203.74761904761905,
+    "target_price": 168.00476190476192,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "4766",
+    "name": "南寶",
+    "direction": "short",
+    "prev_close": 298.0,
+    "entry_reference": 291.0,
+    "stop_price": 298.37142857142857,
+    "target_price": 276.25714285714287,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "4768",
+    "name": "晶呈科技",
+    "direction": "short",
+    "prev_close": 219.0,
+    "entry_reference": 217.16666666666666,
+    "stop_price": 234.43809523809523,
+    "target_price": 182.6238095238095,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "4772",
+    "name": "台特化",
+    "direction": "short",
+    "prev_close": 167.0,
+    "entry_reference": 167.33333333333334,
+    "stop_price": 178.47619047619048,
+    "target_price": 145.04761904761907,
+    "atr_multiple": 1.2
+  }
+]
