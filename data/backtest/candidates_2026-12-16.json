@@ -1,0 +1,182 @@
+[
+  {
+    "stock_id": "6183",
+    "name": "關貿",
+    "direction": "long",
+    "prev_close": 99.7,
+    "entry_reference": 106.66666666666667,
+    "stop_price": 104.00095238095238,
+    "target_price": 111.99809523809525,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6752",
+    "name": "叡揚",
+    "direction": "long",
+    "prev_close": 126.5,
+    "entry_reference": 127.16666666666667,
+    "stop_price": 122.89809523809524,
+    "target_price": 135.70380952380953,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6938",
+    "name": "藍新資訊",
+    "direction": "long",
+    "prev_close": 108.0,
+    "entry_reference": 106.66666666666667,
+    "stop_price": 102.14952380952381,
+    "target_price": 115.70095238095239,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6811",
+    "name": "宏碁資訊",
+    "direction": "long",
+    "prev_close": 251.0,
+    "entry_reference": 267.0,
+    "stop_price": 255.5142857142857,
+    "target_price": 289.9714285714286,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "7714",
+    "name": "創泓科技",
+    "direction": "long",
+    "prev_close": 211.0,
+    "entry_reference": 214.0,
+    "stop_price": 202.21428571428572,
+    "target_price": 237.57142857142856,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "7765",
+    "name": "中華資安",
+    "direction": "long",
+    "prev_close": 416.0,
+    "entry_reference": 439.3333333333333,
+    "stop_price": 410.49047619047616,
+    "target_price": 497.0190476190476,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6957",
+    "name": "裕慶-KY",
+    "direction": "long",
+    "prev_close": 507.0,
+    "entry_reference": 501.5,
+    "stop_price": 471.45714285714286,
+    "target_price": 561.5857142857143,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2221",
+    "name": "大甲",
+    "direction": "long",
+    "prev_close": 136.0,
+    "entry_reference": 131.66666666666666,
+    "stop_price": 122.96666666666665,
+    "target_price": 149.06666666666666,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "9939",
+    "name": "宏全",
+    "direction": "long",
+    "prev_close": 124.5,
+    "entry_reference": 124.0,
+    "stop_price": 122.24285714285715,
+    "target_price": 127.5142857142857,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "4770",
+    "name": "上品",
+    "direction": "short",
+    "prev_close": 247.0,
+    "entry_reference": 245.0,
+    "stop_price": 255.75714285714287,
+    "target_price": 223.48571428571427,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "4768",
+    "name": "晶呈科技",
+    "direction": "short",
+    "prev_close": 214.0,
+    "entry_reference": 207.5,
+    "stop_price": 223.9142857142857,
+    "target_price": 174.67142857142858,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "4772",
+    "name": "台特化",
+    "direction": "short",
+    "prev_close": 165.5,
+    "entry_reference": 160.83333333333334,
+    "stop_price": 170.3904761904762,
+    "target_price": 141.71904761904764,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3455",
+    "name": "由田",
+    "direction": "short",
+    "prev_close": 127.0,
+    "entry_reference": 124.83333333333333,
+    "stop_price": 135.76190476190476,
+    "target_price": 102.97619047619047,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3406",
+    "name": "玉晶光",
+    "direction": "short",
+    "prev_close": 627.0,
+    "entry_reference": 626.6666666666666,
+    "stop_price": 671.9238095238095,
+    "target_price": 536.1523809523809,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "5234",
+    "name": "達興材料",
+    "direction": "short",
+    "prev_close": 207.0,
+    "entry_reference": 204.5,
+    "stop_price": 215.0857142857143,
+    "target_price": 183.32857142857142,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3010",
+    "name": "華立",
+    "direction": "short",
+    "prev_close": 104.0,
+    "entry_reference": 104.66666666666667,
+    "stop_price": 108.60952380952381,
+    "target_price": 96.7809523809524,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3055",
+    "name": "蔚華科",
+    "direction": "short",
+    "prev_close": 115.0,
+    "entry_reference": 110.5,
+    "stop_price": 118.77142857142857,
+    "target_price": 93.95714285714286,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "5434",
+    "name": "崇越",
+    "direction": "short",
+    "prev_close": 394.5,
+    "entry_reference": 398.6666666666667,
+    "stop_price": 423.1380952380953,
+    "target_price": 349.7238095238095,
+    "atr_multiple": 1.2
+  }
+]
