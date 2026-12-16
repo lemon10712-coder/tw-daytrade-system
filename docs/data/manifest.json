@@ -10,8 +10,8 @@
       "issues_count": 3,
       "long_count": 9,
       "short_count": 9,
-      "futures_available": false,
-      "futures_direction": null,
+      "futures_available": true,
+      "futures_direction": "偏空",
       "futures_has_position": false
     },
     {

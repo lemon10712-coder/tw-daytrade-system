@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-16",
-  "generated_at": "2026-12-15T19:33:42.231509+00:00",
+  "generated_at": "2026-12-16T11:47:18.288850+00:00",
   "is_synthetic": false,
   "issues": [
     "股價資料存在缺漏值",
@@ -10,11 +10,11 @@
   "breadth_pct": 0.10282574568288853,
   "breadth_risk_scale": 0.5,
   "futures": {
-    "available": false,
-    "direction": null,
-    "entry": null,
-    "stop": null,
-    "target": null,
+    "available": true,
+    "direction": "short",
+    "entry": 36866.52,
+    "stop": 39018.86571428571,
+    "target": 33638.00142857143,
     "contracts": null
   },
   "long_candidates": [
