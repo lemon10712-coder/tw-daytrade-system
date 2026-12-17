@@ -1,0 +1,162 @@
+[
+  {
+    "stock_id": "6183",
+    "name": "關貿",
+    "direction": "long",
+    "prev_close": 107.5,
+    "entry_reference": 107.66666666666667,
+    "stop_price": 105.04380952380953,
+    "target_price": 112.91238095238096,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2471",
+    "name": "資通",
+    "direction": "long",
+    "prev_close": 83.6,
+    "entry_reference": 98.66666666666667,
+    "stop_price": 91.7409523809524,
+    "target_price": 112.51809523809523,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3029",
+    "name": "零壹",
+    "direction": "long",
+    "prev_close": 150.0,
+    "entry_reference": 147.83333333333334,
+    "stop_price": 142.00476190476192,
+    "target_price": 159.4904761904762,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "7765",
+    "name": "中華資安",
+    "direction": "long",
+    "prev_close": 457.5,
+    "entry_reference": 476.3333333333333,
+    "stop_price": 448.3047619047619,
+    "target_price": 532.3904761904762,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "1795",
+    "name": "美時",
+    "direction": "long",
+    "prev_close": 139.0,
+    "entry_reference": 148.33333333333334,
+    "stop_price": 141.64761904761906,
+    "target_price": 161.7047619047619,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6472",
+    "name": "保瑞",
+    "direction": "long",
+    "prev_close": 311.5,
+    "entry_reference": 309.8333333333333,
+    "stop_price": 298.8619047619047,
+    "target_price": 331.7761904761905,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6782",
+    "name": "視陽",
+    "direction": "long",
+    "prev_close": 343.0,
+    "entry_reference": 330.0,
+    "stop_price": 322.54285714285714,
+    "target_price": 344.9142857142857,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2368",
+    "name": "金像電",
+    "direction": "short",
+    "prev_close": 640.0,
+    "entry_reference": 627.0,
+    "stop_price": 692.9142857142857,
+    "target_price": 495.1714285714286,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6715",
+    "name": "嘉基",
+    "direction": "short",
+    "prev_close": 230.5,
+    "entry_reference": 210.0,
+    "stop_price": 228.5142857142857,
+    "target_price": 172.9714285714286,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6805",
+    "name": "富世達",
+    "direction": "short",
+    "prev_close": 1340.0,
+    "entry_reference": 1250.0,
+    "stop_price": 1358.4285714285713,
+    "target_price": 1033.1428571428573,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "4770",
+    "name": "上品",
+    "direction": "short",
+    "prev_close": 240.5,
+    "entry_reference": 228.0,
+    "stop_price": 237.42857142857142,
+    "target_price": 209.14285714285717,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "4755",
+    "name": "三福化",
+    "direction": "short",
+    "prev_close": 102.5,
+    "entry_reference": 98.83333333333333,
+    "stop_price": 102.47619047619047,
+    "target_price": 91.54761904761905,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "1773",
+    "name": "勝一",
+    "direction": "short",
+    "prev_close": 131.5,
+    "entry_reference": 128.5,
+    "stop_price": 132.22857142857143,
+    "target_price": 121.04285714285714,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "5234",
+    "name": "達興材料",
+    "direction": "short",
+    "prev_close": 202.0,
+    "entry_reference": 203.33333333333334,
+    "stop_price": 212.67619047619047,
+    "target_price": 184.6476190476191,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3406",
+    "name": "玉晶光",
+    "direction": "short",
+    "prev_close": 622.0,
+    "entry_reference": 606.0,
+    "stop_price": 645.7714285714286,
+    "target_price": 526.4571428571428,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6278",
+    "name": "台表科",
+    "direction": "short",
+    "prev_close": 163.0,
+    "entry_reference": 156.16666666666666,
+    "stop_price": 167.6952380952381,
+    "target_price": 133.10952380952378,
+    "atr_multiple": 1.2
+  }
+]
