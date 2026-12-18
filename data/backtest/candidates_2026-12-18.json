@@ -1,0 +1,122 @@
+[
+  {
+    "stock_id": "6183",
+    "name": "關貿",
+    "direction": "long",
+    "prev_close": 105.0,
+    "entry_reference": 109.33333333333333,
+    "stop_price": 106.3847619047619,
+    "target_price": 115.23047619047618,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3029",
+    "name": "零壹",
+    "direction": "long",
+    "prev_close": 150.5,
+    "entry_reference": 156.83333333333334,
+    "stop_price": 150.53333333333333,
+    "target_price": 169.43333333333337,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6214",
+    "name": "精誠",
+    "direction": "long",
+    "prev_close": 183.0,
+    "entry_reference": 188.5,
+    "stop_price": 182.75714285714287,
+    "target_price": 199.98571428571427,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6416",
+    "name": "瑞祺電通",
+    "direction": "long",
+    "prev_close": 147.0,
+    "entry_reference": 152.66666666666666,
+    "stop_price": 143.6238095238095,
+    "target_price": 170.75238095238095,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6285",
+    "name": "啟碁",
+    "direction": "long",
+    "prev_close": 232.5,
+    "entry_reference": 249.66666666666666,
+    "stop_price": 234.66666666666666,
+    "target_price": 279.66666666666663,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2345",
+    "name": "智邦",
+    "direction": "long",
+    "prev_close": 1700.0,
+    "entry_reference": 1815.0,
+    "stop_price": 1698.0,
+    "target_price": 2049.0,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "7765",
+    "name": "中華資安",
+    "direction": "long",
+    "prev_close": 461.0,
+    "entry_reference": 486.3333333333333,
+    "stop_price": 456.76190476190476,
+    "target_price": 545.4761904761904,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "8454",
+    "name": "富邦媒",
+    "direction": "long",
+    "prev_close": 199.0,
+    "entry_reference": 212.83333333333334,
+    "stop_price": 206.44761904761907,
+    "target_price": 225.6047619047619,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6902",
+    "name": "GOGOLOOK",
+    "direction": "long",
+    "prev_close": 118.0,
+    "entry_reference": 121.83333333333333,
+    "stop_price": 116.3047619047619,
+    "target_price": 132.8904761904762,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2850",
+    "name": "新產",
+    "direction": "short",
+    "prev_close": 138.0,
+    "entry_reference": 138.66666666666666,
+    "stop_price": 141.53809523809522,
+    "target_price": 132.92380952380952,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2881",
+    "name": "富邦金",
+    "direction": "short",
+    "prev_close": 122.5,
+    "entry_reference": 128.16666666666666,
+    "stop_price": 131.85238095238094,
+    "target_price": 120.79523809523809,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "1303",
+    "name": "南亞",
+    "direction": "short",
+    "prev_close": 196.0,
+    "entry_reference": 210.83333333333334,
+    "stop_price": 227.03333333333333,
+    "target_price": 178.43333333333337,
+    "atr_multiple": 1.2
+  }
+]
