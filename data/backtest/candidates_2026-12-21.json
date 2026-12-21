@@ -1,0 +1,122 @@
+[
+  {
+    "stock_id": "6231",
+    "name": "系微",
+    "direction": "long",
+    "prev_close": 198.0,
+    "entry_reference": 252.0,
+    "stop_price": 238.92857142857142,
+    "target_price": 278.14285714285717,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6752",
+    "name": "叡揚",
+    "direction": "long",
+    "prev_close": 124.5,
+    "entry_reference": 125.66666666666667,
+    "stop_price": 121.34666666666666,
+    "target_price": 134.30666666666667,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6938",
+    "name": "藍新資訊",
+    "direction": "long",
+    "prev_close": 106.0,
+    "entry_reference": 112.66666666666667,
+    "stop_price": 107.8752380952381,
+    "target_price": 122.24952380952381,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6416",
+    "name": "瑞祺電通",
+    "direction": "long",
+    "prev_close": 155.5,
+    "entry_reference": 159.0,
+    "stop_price": 150.0857142857143,
+    "target_price": 176.82857142857142,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6263",
+    "name": "普萊德",
+    "direction": "long",
+    "prev_close": 168.0,
+    "entry_reference": 180.5,
+    "stop_price": 173.9,
+    "target_price": 193.7,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6285",
+    "name": "啟碁",
+    "direction": "long",
+    "prev_close": 255.5,
+    "entry_reference": 253.33333333333334,
+    "stop_price": 239.53333333333333,
+    "target_price": 280.9333333333334,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6423",
+    "name": "億而得",
+    "direction": "long",
+    "prev_close": 107.5,
+    "entry_reference": 104.83333333333333,
+    "stop_price": 100.95904761904761,
+    "target_price": 112.58190476190477,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "5269",
+    "name": "祥碩",
+    "direction": "long",
+    "prev_close": 1180.0,
+    "entry_reference": 1223.3333333333333,
+    "stop_price": 1176.6190476190475,
+    "target_price": 1316.7619047619048,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3035",
+    "name": "智原",
+    "direction": "long",
+    "prev_close": 192.5,
+    "entry_reference": 195.5,
+    "stop_price": 188.3,
+    "target_price": 209.89999999999998,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3008",
+    "name": "大立光",
+    "direction": "short",
+    "prev_close": 4280.0,
+    "entry_reference": 4150.0,
+    "stop_price": 4384.428571428572,
+    "target_price": 3681.142857142857,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6278",
+    "name": "台表科",
+    "direction": "short",
+    "prev_close": 174.5,
+    "entry_reference": 174.33333333333334,
+    "stop_price": 185.00476190476192,
+    "target_price": 152.9904761904762,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2486",
+    "name": "一詮",
+    "direction": "short",
+    "prev_close": 130.5,
+    "entry_reference": 130.33333333333334,
+    "stop_price": 136.11904761904762,
+    "target_price": 118.76190476190479,
+    "atr_multiple": 1.2
+  }
+]
