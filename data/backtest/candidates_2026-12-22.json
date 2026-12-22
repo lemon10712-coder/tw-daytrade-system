@@ -1,0 +1,92 @@
+[
+  {
+    "stock_id": "6183",
+    "name": "關貿",
+    "direction": "long",
+    "prev_close": 105.0,
+    "entry_reference": 114.0,
+    "stop_price": 109.92857142857143,
+    "target_price": 122.14285714285714,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3147",
+    "name": "大綜",
+    "direction": "long",
+    "prev_close": 396.5,
+    "entry_reference": 387.8333333333333,
+    "stop_price": 367.647619047619,
+    "target_price": 428.20476190476194,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "5403",
+    "name": "中菲",
+    "direction": "long",
+    "prev_close": 101.0,
+    "entry_reference": 106.66666666666667,
+    "stop_price": 103.76952380952382,
+    "target_price": 112.46095238095238,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6166",
+    "name": "凌華",
+    "direction": "long",
+    "prev_close": 127.0,
+    "entry_reference": 135.5,
+    "stop_price": 128.1457142857143,
+    "target_price": 150.20857142857142,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6206",
+    "name": "飛捷",
+    "direction": "long",
+    "prev_close": 129.0,
+    "entry_reference": 128.33333333333334,
+    "stop_price": 123.44761904761906,
+    "target_price": 138.10476190476192,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6579",
+    "name": "研揚",
+    "direction": "long",
+    "prev_close": 158.5,
+    "entry_reference": 165.66666666666666,
+    "stop_price": 161.5095238095238,
+    "target_price": 173.98095238095235,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6423",
+    "name": "億而得",
+    "direction": "long",
+    "prev_close": 106.5,
+    "entry_reference": 108.16666666666667,
+    "stop_price": 104.2152380952381,
+    "target_price": 116.0695238095238,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6907",
+    "name": "雅特力-KY",
+    "direction": "long",
+    "prev_close": 117.0,
+    "entry_reference": 117.83333333333333,
+    "stop_price": 110.29047619047618,
+    "target_price": 132.9190476190476,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2451",
+    "name": "創見",
+    "direction": "long",
+    "prev_close": 260.5,
+    "entry_reference": 275.0,
+    "stop_price": 263.3,
+    "target_price": 298.4,
+    "atr_multiple": 1.2
+  }
+]
