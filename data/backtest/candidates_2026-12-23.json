@@ -1,0 +1,92 @@
+[
+  {
+    "stock_id": "6285",
+    "name": "啟碁",
+    "direction": "long",
+    "prev_close": 277.0,
+    "entry_reference": 284.6666666666667,
+    "stop_price": 270.4809523809524,
+    "target_price": 313.0380952380953,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3596",
+    "name": "智易",
+    "direction": "long",
+    "prev_close": 172.5,
+    "entry_reference": 185.16666666666666,
+    "stop_price": 179.38095238095238,
+    "target_price": 196.7380952380952,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6416",
+    "name": "瑞祺電通",
+    "direction": "long",
+    "prev_close": 170.0,
+    "entry_reference": 170.83333333333334,
+    "stop_price": 161.44761904761907,
+    "target_price": 189.6047619047619,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "7823",
+    "name": "奧義賽博-KY創",
+    "direction": "long",
+    "prev_close": 110.0,
+    "entry_reference": 121.0,
+    "stop_price": 114.19428571428571,
+    "target_price": 134.61142857142858,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "8454",
+    "name": "富邦媒",
+    "direction": "long",
+    "prev_close": 222.5,
+    "entry_reference": 225.33333333333334,
+    "stop_price": 219.11904761904762,
+    "target_price": 237.7619047619048,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "7765",
+    "name": "中華資安",
+    "direction": "long",
+    "prev_close": 567.0,
+    "entry_reference": 603.3333333333334,
+    "stop_price": 567.6761904761905,
+    "target_price": 674.6476190476191,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6183",
+    "name": "關貿",
+    "direction": "long",
+    "prev_close": 115.5,
+    "entry_reference": 122.66666666666667,
+    "stop_price": 117.62666666666667,
+    "target_price": 132.74666666666667,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6214",
+    "name": "精誠",
+    "direction": "long",
+    "prev_close": 211.0,
+    "entry_reference": 210.83333333333334,
+    "stop_price": 204.06190476190477,
+    "target_price": 224.3761904761905,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3029",
+    "name": "零壹",
+    "direction": "long",
+    "prev_close": 171.5,
+    "entry_reference": 173.0,
+    "stop_price": 166.7,
+    "target_price": 185.60000000000002,
+    "atr_multiple": 1.2
+  }
+]
