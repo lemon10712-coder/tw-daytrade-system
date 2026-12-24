@@ -1,0 +1,122 @@
+[
+  {
+    "stock_id": "8454",
+    "name": "富邦媒",
+    "direction": "long",
+    "prev_close": 222.5,
+    "entry_reference": 226.5,
+    "stop_price": 220.75714285714287,
+    "target_price": 237.98571428571427,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6902",
+    "name": "GOGOLOOK",
+    "direction": "long",
+    "prev_close": 141.0,
+    "entry_reference": 140.16666666666666,
+    "stop_price": 134.89523809523808,
+    "target_price": 150.7095238095238,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "7823",
+    "name": "奧義賽博-KY創",
+    "direction": "long",
+    "prev_close": 121.0,
+    "entry_reference": 133.0,
+    "stop_price": 125.39714285714285,
+    "target_price": 148.2057142857143,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6183",
+    "name": "關貿",
+    "direction": "long",
+    "prev_close": 127.0,
+    "entry_reference": 131.66666666666666,
+    "stop_price": 126.60095238095238,
+    "target_price": 141.79809523809521,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6214",
+    "name": "精誠",
+    "direction": "long",
+    "prev_close": 214.0,
+    "entry_reference": 229.66666666666666,
+    "stop_price": 221.52380952380952,
+    "target_price": 245.95238095238093,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3029",
+    "name": "零壹",
+    "direction": "long",
+    "prev_close": 172.5,
+    "entry_reference": 167.66666666666666,
+    "stop_price": 161.36666666666665,
+    "target_price": 180.26666666666668,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "5388",
+    "name": "中磊",
+    "direction": "long",
+    "prev_close": 93.2,
+    "entry_reference": 99.13333333333333,
+    "stop_price": 95.38761904761904,
+    "target_price": 106.6247619047619,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3596",
+    "name": "智易",
+    "direction": "long",
+    "prev_close": 189.5,
+    "entry_reference": 202.0,
+    "stop_price": 194.84285714285716,
+    "target_price": 216.3142857142857,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6285",
+    "name": "啟碁",
+    "direction": "long",
+    "prev_close": 279.5,
+    "entry_reference": 280.3333333333333,
+    "stop_price": 266.57619047619045,
+    "target_price": 307.84761904761905,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3008",
+    "name": "大立光",
+    "direction": "short",
+    "prev_close": 4155.0,
+    "entry_reference": 3965.0,
+    "stop_price": 4186.142857142857,
+    "target_price": 3522.7142857142862,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6278",
+    "name": "台表科",
+    "direction": "short",
+    "prev_close": 173.0,
+    "entry_reference": 165.33333333333334,
+    "stop_price": 174.84761904761905,
+    "target_price": 146.30476190476193,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2486",
+    "name": "一詮",
+    "direction": "short",
+    "prev_close": 126.5,
+    "entry_reference": 118.83333333333333,
+    "stop_price": 125.17619047619047,
+    "target_price": 106.14761904761905,
+    "atr_multiple": 1.2
+  }
+]
