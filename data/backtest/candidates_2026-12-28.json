@@ -1,0 +1,152 @@
+[
+  {
+    "stock_id": "6902",
+    "name": "GOGOLOOK",
+    "direction": "long",
+    "prev_close": 133.5,
+    "entry_reference": 135.16666666666666,
+    "stop_price": 130.1095238095238,
+    "target_price": 145.28095238095236,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "7765",
+    "name": "中華資安",
+    "direction": "long",
+    "prev_close": 688.0,
+    "entry_reference": 695.3333333333334,
+    "stop_price": 661.6904761904763,
+    "target_price": 762.6190476190476,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "7823",
+    "name": "奧義賽博-KY創",
+    "direction": "long",
+    "prev_close": 146.0,
+    "entry_reference": 146.0,
+    "stop_price": 138.4742857142857,
+    "target_price": 161.05142857142857,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6446",
+    "name": "藥華藥",
+    "direction": "long",
+    "prev_close": 1440.0,
+    "entry_reference": 1436.6666666666667,
+    "stop_price": 1386.095238095238,
+    "target_price": 1537.809523809524,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6472",
+    "name": "保瑞",
+    "direction": "long",
+    "prev_close": 380.5,
+    "entry_reference": 385.0,
+    "stop_price": 372.7857142857143,
+    "target_price": 409.42857142857144,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6782",
+    "name": "視陽",
+    "direction": "long",
+    "prev_close": 361.0,
+    "entry_reference": 359.8333333333333,
+    "stop_price": 352.2047619047619,
+    "target_price": 375.0904761904762,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "8478",
+    "name": "東哥遊艇",
+    "direction": "long",
+    "prev_close": 119.0,
+    "entry_reference": 123.0,
+    "stop_price": 117.41142857142857,
+    "target_price": 134.17714285714285,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "1736",
+    "name": "喬山",
+    "direction": "long",
+    "prev_close": 111.0,
+    "entry_reference": 112.16666666666667,
+    "stop_price": 109.27809523809525,
+    "target_price": 117.94380952380952,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6670",
+    "name": "復盛應用",
+    "direction": "long",
+    "prev_close": 290.0,
+    "entry_reference": 290.8333333333333,
+    "stop_price": 286.67619047619047,
+    "target_price": 299.147619047619,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6213",
+    "name": "聯茂",
+    "direction": "short",
+    "prev_close": 407.5,
+    "entry_reference": 404.0,
+    "stop_price": 438.5857142857143,
+    "target_price": 334.8285714285714,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "8046",
+    "name": "南電",
+    "direction": "short",
+    "prev_close": 459.5,
+    "entry_reference": 449.8333333333333,
+    "stop_price": 485.79047619047617,
+    "target_price": 377.9190476190476,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "7795",
+    "name": "長廣",
+    "direction": "short",
+    "prev_close": 208.0,
+    "entry_reference": 208.33333333333334,
+    "stop_price": 220.97619047619048,
+    "target_price": 183.04761904761907,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6515",
+    "name": "穎崴",
+    "direction": "short",
+    "prev_close": 2640.0,
+    "entry_reference": 2663.3333333333335,
+    "stop_price": 2842.0476190476193,
+    "target_price": 2305.904761904762,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2458",
+    "name": "義隆",
+    "direction": "short",
+    "prev_close": 105.5,
+    "entry_reference": 105.5,
+    "stop_price": 106.74285714285715,
+    "target_price": 103.0142857142857,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3135",
+    "name": "凌航",
+    "direction": "short",
+    "prev_close": 103.0,
+    "entry_reference": 103.5,
+    "stop_price": 106.67142857142858,
+    "target_price": 97.15714285714284,
+    "atr_multiple": 1.2
+  }
+]
