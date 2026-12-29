@@ -1,0 +1,92 @@
+[
+  {
+    "stock_id": "6902",
+    "name": "GOGOLOOK",
+    "direction": "long",
+    "prev_close": 133.5,
+    "entry_reference": 144.0,
+    "stop_price": 138.5142857142857,
+    "target_price": 154.9714285714286,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "7765",
+    "name": "中華資安",
+    "direction": "long",
+    "prev_close": 688.0,
+    "entry_reference": 658.6666666666666,
+    "stop_price": 622.9666666666666,
+    "target_price": 730.0666666666667,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "7823",
+    "name": "奧義賽博-KY創",
+    "direction": "long",
+    "prev_close": 146.0,
+    "entry_reference": 139.83333333333334,
+    "stop_price": 131.94761904761907,
+    "target_price": 155.6047619047619,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "5388",
+    "name": "中磊",
+    "direction": "long",
+    "prev_close": 109.5,
+    "entry_reference": 110.33333333333333,
+    "stop_price": 105.97904761904762,
+    "target_price": 119.04190476190475,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3596",
+    "name": "智易",
+    "direction": "long",
+    "prev_close": 208.0,
+    "entry_reference": 210.83333333333334,
+    "stop_price": 203.46190476190478,
+    "target_price": 225.57619047619048,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6416",
+    "name": "瑞祺電通",
+    "direction": "long",
+    "prev_close": 177.0,
+    "entry_reference": 187.0,
+    "stop_price": 178.68571428571428,
+    "target_price": 203.62857142857143,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3450",
+    "name": "聯鈞",
+    "direction": "short",
+    "prev_close": 248.5,
+    "entry_reference": 245.33333333333334,
+    "stop_price": 258.06190476190477,
+    "target_price": 219.8761904761905,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6271",
+    "name": "同欣電",
+    "direction": "short",
+    "prev_close": 202.0,
+    "entry_reference": 195.83333333333334,
+    "stop_price": 204.23333333333335,
+    "target_price": 179.03333333333333,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3135",
+    "name": "凌航",
+    "direction": "short",
+    "prev_close": 103.0,
+    "entry_reference": 100.73333333333333,
+    "stop_price": 103.51904761904763,
+    "target_price": 95.16190476190475,
+    "atr_multiple": 1.2
+  }
+]
