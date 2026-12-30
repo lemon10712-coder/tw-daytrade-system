@@ -1,0 +1,102 @@
+[
+  {
+    "stock_id": "6902",
+    "name": "GOGOLOOK",
+    "direction": "long",
+    "prev_close": 146.5,
+    "entry_reference": 157.0,
+    "stop_price": 150.31428571428572,
+    "target_price": 170.37142857142857,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "7823",
+    "name": "奧義賽博-KY創",
+    "direction": "long",
+    "prev_close": 136.0,
+    "entry_reference": 145.16666666666666,
+    "stop_price": 136.57809523809522,
+    "target_price": 162.34380952380954,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "7765",
+    "name": "中華資安",
+    "direction": "long",
+    "prev_close": 643.0,
+    "entry_reference": 679.0,
+    "stop_price": 639.4,
+    "target_price": 758.2,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2254",
+    "name": "巨鎧精密-創",
+    "direction": "long",
+    "prev_close": 141.0,
+    "entry_reference": 143.0,
+    "stop_price": 140.94285714285715,
+    "target_price": 147.1142857142857,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2233",
+    "name": "宇隆",
+    "direction": "long",
+    "prev_close": 113.5,
+    "entry_reference": 119.33333333333333,
+    "stop_price": 112.85333333333332,
+    "target_price": 132.29333333333335,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2207",
+    "name": "和泰車",
+    "direction": "long",
+    "prev_close": 568.0,
+    "entry_reference": 568.6666666666666,
+    "stop_price": 561.6380952380952,
+    "target_price": 582.7238095238096,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2301",
+    "name": "光寶科",
+    "direction": "long",
+    "prev_close": 215.5,
+    "entry_reference": 229.16666666666666,
+    "stop_price": 221.28095238095239,
+    "target_price": 244.9380952380952,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "7710",
+    "name": "東擎科技",
+    "direction": "long",
+    "prev_close": 137.5,
+    "entry_reference": 143.5,
+    "stop_price": 138.18571428571428,
+    "target_price": 154.12857142857143,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6579",
+    "name": "研揚",
+    "direction": "long",
+    "prev_close": 164.0,
+    "entry_reference": 167.0,
+    "stop_price": 162.45714285714286,
+    "target_price": 176.0857142857143,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2881",
+    "name": "富邦金",
+    "direction": "short",
+    "prev_close": 122.5,
+    "entry_reference": 125.16666666666667,
+    "stop_price": 127.9952380952381,
+    "target_price": 119.50952380952383,
+    "atr_multiple": 1.2
+  }
+]
