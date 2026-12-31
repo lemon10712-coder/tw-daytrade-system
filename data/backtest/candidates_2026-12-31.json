@@ -1,0 +1,92 @@
+[
+  {
+    "stock_id": "3147",
+    "name": "大綜",
+    "direction": "long",
+    "prev_close": 390.0,
+    "entry_reference": 363.3333333333333,
+    "stop_price": 343.06190476190477,
+    "target_price": 403.8761904761904,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "4953",
+    "name": "緯致",
+    "direction": "long",
+    "prev_close": 119.0,
+    "entry_reference": 130.0,
+    "stop_price": 125.30285714285715,
+    "target_price": 139.3942857142857,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "5403",
+    "name": "中菲",
+    "direction": "long",
+    "prev_close": 109.5,
+    "entry_reference": 106.83333333333333,
+    "stop_price": 103.79904761904761,
+    "target_price": 112.90190476190476,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6416",
+    "name": "瑞祺電通",
+    "direction": "long",
+    "prev_close": 208.5,
+    "entry_reference": 221.33333333333334,
+    "stop_price": 211.1761904761905,
+    "target_price": 241.64761904761903,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "5388",
+    "name": "中磊",
+    "direction": "long",
+    "prev_close": 113.0,
+    "entry_reference": 112.83333333333333,
+    "stop_price": 108.58190476190475,
+    "target_price": 121.33619047619048,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3558",
+    "name": "神準",
+    "direction": "long",
+    "prev_close": 119.0,
+    "entry_reference": 132.66666666666666,
+    "stop_price": 126.29809523809523,
+    "target_price": 145.4038095238095,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6753",
+    "name": "龍德造船",
+    "direction": "long",
+    "prev_close": 136.5,
+    "entry_reference": 134.83333333333334,
+    "stop_price": 129.51904761904763,
+    "target_price": 145.46190476190478,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2615",
+    "name": "萬海",
+    "direction": "long",
+    "prev_close": 105.5,
+    "entry_reference": 107.0,
+    "stop_price": 104.00857142857143,
+    "target_price": 112.98285714285714,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "2603",
+    "name": "長榮",
+    "direction": "long",
+    "prev_close": 261.0,
+    "entry_reference": 266.3333333333333,
+    "stop_price": 261.2333333333333,
+    "target_price": 276.53333333333336,
+    "atr_multiple": 1.2
+  }
+]
