@@ -1,0 +1,92 @@
+[
+  {
+    "stock_id": "3147",
+    "name": "大綜",
+    "direction": "long",
+    "prev_close": 376.0,
+    "entry_reference": 391.8333333333333,
+    "stop_price": 371.5190476190476,
+    "target_price": 432.4619047619047,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "4953",
+    "name": "緯致",
+    "direction": "long",
+    "prev_close": 134.0,
+    "entry_reference": 134.83333333333334,
+    "stop_price": 130.3761904761905,
+    "target_price": 143.74761904761905,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "5403",
+    "name": "中菲",
+    "direction": "long",
+    "prev_close": 107.5,
+    "entry_reference": 114.33333333333333,
+    "stop_price": 110.41619047619047,
+    "target_price": 122.16761904761906,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "3088",
+    "name": "艾訊",
+    "direction": "long",
+    "prev_close": 122.0,
+    "entry_reference": 123.5,
+    "stop_price": 118.18571428571428,
+    "target_price": 134.12857142857143,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "5474",
+    "name": "聰泰",
+    "direction": "long",
+    "prev_close": 159.0,
+    "entry_reference": 167.66666666666666,
+    "stop_price": 160.2952380952381,
+    "target_price": 182.4095238095238,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6922",
+    "name": "宸曜",
+    "direction": "long",
+    "prev_close": 237.5,
+    "entry_reference": 253.16666666666666,
+    "stop_price": 240.73809523809524,
+    "target_price": 278.0238095238095,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6173",
+    "name": "信昌電",
+    "direction": "short",
+    "prev_close": 134.5,
+    "entry_reference": 132.66666666666666,
+    "stop_price": 143.25238095238095,
+    "target_price": 111.49523809523808,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6727",
+    "name": "亞泰金屬",
+    "direction": "short",
+    "prev_close": 246.0,
+    "entry_reference": 238.16666666666666,
+    "stop_price": 257.7523809523809,
+    "target_price": 198.99523809523814,
+    "atr_multiple": 1.2
+  },
+  {
+    "stock_id": "6449",
+    "name": "鈺邦",
+    "direction": "short",
+    "prev_close": 117.0,
+    "entry_reference": 112.16666666666667,
+    "stop_price": 116.58095238095238,
+    "target_price": 103.33809523809525,
+    "atr_multiple": 1.2
+  }
+]
